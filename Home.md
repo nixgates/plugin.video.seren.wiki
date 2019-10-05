@@ -1,5 +1,5 @@
 # Seren Wiki
 
-[Custom Provider Information](https://github.com/nixgates/plugin.video.seren/wiki/Custom-Providers)
+[Custom Provider Information](https://www.github.com/nixgates/plugin.video.seren/wiki/Custom-Providers)
 
-[FAQ](https://github.com/nixgates/plugin.video.seren/wiki/FAQ)
+[FAQ](https://www.github.com/nixgates/plugin.video.seren/wiki/FAQ)
