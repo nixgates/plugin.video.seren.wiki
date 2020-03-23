@@ -133,7 +133,7 @@ The following properties (which may potentially be unfilled) are available to th
 | `process_started` | a boolean value to identify that all setup for scraping has completed |
 | `progress` | Percentage of elapsed time in reference to the timeout for scraping |
 | `remaining_providers_count` | Count of all remaining providers |
-| `remaining_providers_list` | `|`-separated list of remaining provider names |
+| `remaining_providers_list` | Pipe-separated list of remaining provider names |
 | `SD_sources` | Count of playable SD sources |
 | `total_torrents` | Total count of all torrent sources |
 
@@ -145,9 +145,9 @@ The following property (which may potentially be unfilled) is available to the `
 |----------|-------------|
 | `notification_text` | Text indicating the current step in scraping/playback |
 
-# Scraping Window Properties
+# Source Select Item Properties
 
-The following properties (which may potentially be unfilled) are available to the `source_select.xml` window:
+The following properties (which may potentially be unfilled) are available to the sources inside the `source_select.xml` window:
 
 | Property | Description |
 |----------|-------------|
