@@ -193,6 +193,11 @@ Each window has a set of IDs that **must** be included in the layout for the win
 | 3009 | `button` | Install Package |
 | 3010 | `button` | Uninstall Package |
 
+`get_sources.xml`
+| ID | Control Type | Control Description |
+|-------|---|-------------|
+| 2000 | `list` | Remaining Providers List |
+
 `playing_next.xml`
 | ID | Control Type | Control Description |
 |-------|---|-------------|
